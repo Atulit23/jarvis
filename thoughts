@@ -1,0 +1,17 @@
+thougts
+
+it needs to inherently understand everything, it should not be fixed, it needs a plan of action
+
+for example i say explain me abc.py, here's what it should do, it should plan first:
+
+1. i need to explain the file abc.py
+2. i should first open the file and get its contents
+3. return a command to read abc.py
+4. execute the command
+5. give the output to the model
+6. and generate the final response
+
+need to generalize these action protocols 
+
+i need this to be more than a llm wrapper something much more profound idk what thohi
+hi
